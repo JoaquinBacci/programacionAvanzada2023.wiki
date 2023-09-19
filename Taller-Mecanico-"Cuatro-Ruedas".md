@@ -6,7 +6,7 @@ El objetivo de este trabajo práctico es desarrollar un sistema de gestión para
 sistema permitirá a los propietarios y empleados del taller administrar eficientemente las operaciones
 diarias, desde la recepción de vehículos hasta la entrega de los mismos a los clientes.
 
-### Integrantes del Equipo de Desarrollo
+# Integrantes del Equipo de Desarrollo
 
 <html><body>
 <!--StartFragment--><div dir="ltr" style="margin-left:0pt;" align="left" id="docs-internal-guid-d710b7dd-7fff-47d4-774a-9010682e43d8">
