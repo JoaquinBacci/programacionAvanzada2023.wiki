@@ -9,17 +9,17 @@ diarias, desde la recepción de vehículos hasta la entrega de los mismos a los 
 ### Integrantes del Equipo de Desarrollo
 
 <html><body>
-<!--StartFragment--><div dir="ltr" style="margin-left:0pt;" align="left" id="docs-internal-guid-f8e0d0a7-7fff-f689-b3ea-4a7890703290">
+<!--StartFragment--><div dir="ltr" style="margin-left:0pt;" align="left" id="docs-internal-guid-d710b7dd-7fff-47d4-774a-9010682e43d8">
 
 Responsabilidad | Persona Responsable
 -- | --
 Product Owner | Juan Vanzetti
 Scrum Master | Juan Tarletta
-Developer 1 | Mauricio F. Flores
-Developer 2 | Joaquín Baccifava
-Developer 3 | Maite Mancini Buteler
-Developer 4 | Nicolas Mamani
-Developer 5 | Mateo Ferradans
+Developer 1 | Joaquín Baccifava
+Developer 2 | Mauricio F. Flores
+Developer 3 | Mateo Ferradans
+Developer 4 | Maite Mancini Buteler
+Developer 5 | Nicolas Mamani
 
 </div><!--EndFragment-->
 </body>
