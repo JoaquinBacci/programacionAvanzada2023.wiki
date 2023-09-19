@@ -61,6 +61,8 @@ Número | Nombre | Descripción | Criterios de Aceptación
 
 * Diagrama Entidad Relación
 
+![DER v1.0](https://imgbox.com/A8XVBGZx)
+
 # Versión 0.2
 * Interfaces de Usuario
 * User Stories
