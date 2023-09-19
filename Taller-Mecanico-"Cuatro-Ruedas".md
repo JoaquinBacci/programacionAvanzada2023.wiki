@@ -25,9 +25,7 @@ Developer 5 | Nicolas Mamani
 </body>
 </html>
 
-### Version 0.1
+# Versión 0.1
 ## Interfaces de Usuario
 ## User Stories
 ## Diagrama Entidad Relación
-
-### Version 0.2
