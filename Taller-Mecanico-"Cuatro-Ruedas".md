@@ -1,6 +1,6 @@
 ¡Bienvenido a la Wiki del Proyecto "Cuatro Ruedas"!
 
-### Descripción del proyecto
+# Descripción del proyecto
 
 El objetivo de este trabajo práctico es desarrollar un sistema de gestión para un taller mecánico. El
 sistema permitirá a los propietarios y empleados del taller administrar eficientemente las operaciones
