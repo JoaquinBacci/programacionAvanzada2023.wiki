@@ -28,6 +28,37 @@ Developer 5 | Nicolas Mamani
 # Versión 0.1
 * Interfaces de Usuario
 * User Stories
+
+<html><body>
+<!--StartFragment--><div dir="ltr" style="margin-left:0pt;" align="left" id="docs-internal-guid-c5106114-7fff-d653-7b3a-445199f37345">
+
+Número | Nombre | Descripción | Criterios de Aceptación
+-- | -- | -- | --
+1 | Registrar Marca |   |  
+2 | Modificar Marca |   |  
+3 | Eliminar Marca |   |  
+4 | Consultar Marca |   |  
+5 | Registrar Modelo |   |  
+6 | Modificar Modelo |   |  
+7 | Eliminar Modelo |   |  
+8 | Consultar Modelo |   |  
+9 | Registrar Vehículo |   |  
+10 | Modificar Vehículo |   |  
+11 | Eliminar Vehículo |   |  
+12 | Consultar Vehículo |   |  
+13 | Registrar Cliente | Cómo encargado del taller mecánico, quiero poder registrar un cliente, para poder relacionarlo con los vehículos que atiendo en el taller. | Se debe ingresar el DNI, número de teléfono, nombre y apellido de la persona, email y dirección son opcionales. El DNI y número de teléfono solo aceptan números.
+14 | Modificar Cliente | Como encargado del taller mecánico, quiero poder dar de baja los datos de un cliente para que ya no aparezca en los resultados de búsqueda y sea más fácil encontrar a otros clientes. | Se debe ingresar el DNI, número de teléfono, nombre y apellido de la persona, email y dirección son opcionales.El DNI y número de teléfono solo aceptan números.
+15 | Eliminar Cliente | Como encargado del taller mecánico, quiero poder dar de baja los datos de un cliente para que ya no aparezca en los resultados de búsqueda y sea más fácil encontrar a otros clientes. | Se debe poder seleccionar al cliente que desea eliminar de la lista de clientes. Se debe mostrar una confirmación para asegurarse de que desea eliminar al cliente. Al confirmar la eliminación, el cliente debe cambiar su estado en la base de datos para no ser mostrado en los resultados de búsqueda..
+16 | Consultar Cliente | Como encargado del taller mecánico, buscar un cliente y poder ver sus datos personales cuando sea necesario. | Se debe poder buscar al cliente por su nombre o DNI. Al seleccionar al cliente de la lista, se deben mostrar todos sus datos personales.
+17 | Registrar Tecnico |   |  
+18 | Modificar Tecnico |   |  
+19 | Eliminar Tecnico |   |  
+20 | Consultar Tecnico |   |  
+
+</div><!--EndFragment-->
+</body>
+</html>
+
 * Diagrama Entidad Relación
 
 # Versión 0.2
