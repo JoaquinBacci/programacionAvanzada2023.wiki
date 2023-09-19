@@ -31,6 +31,6 @@ Developer 5 | Nicolas Mamani
 * Diagrama Entidad Relación
 
 # Versión 0.2
-## Interfaces de Usuario
-## User Stories
-## Diagrama Entidad Relación
+* Interfaces de Usuario
+* User Stories
+* Diagrama Entidad Relación
