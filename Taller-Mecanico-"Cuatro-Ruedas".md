@@ -24,3 +24,7 @@ Developer 5 | Nicolas Mamani
 </div><!--EndFragment-->
 </body>
 </html>
+
+### Version 0.1
+
+### Version 0.2
