@@ -26,6 +26,7 @@ Developer 5 | Nicolas Mamani
 </html>
 
 # Versión 0.1
+Entrega Aproximada 11/09/2023, duración en Sprints 1 (15 días).
 * Interfaces de Usuario
 * User Stories
 
@@ -61,9 +62,11 @@ Número | Nombre | Descripción | Criterios de Aceptación
 
 * Diagrama Entidad Relación
 
-![DER v1.0](https://imgbox.com/A8XVBGZx)
+<a href="https://imgbox.com/A8XVBGZx" target="_blank"><img src="https://images2.imgbox.com/3a/95/A8XVBGZx_o.png" alt="image host"/></a>
 
 # Versión 0.2
+Entrega Aproximada 09/10/2023, duración en Sprints 2 (30 días).
+
 * Interfaces de Usuario
 * User Stories
 * Diagrama Entidad Relación
