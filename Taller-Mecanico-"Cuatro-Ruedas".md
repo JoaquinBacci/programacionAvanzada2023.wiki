@@ -42,18 +42,18 @@ Entrega Aproximada 11/09/2023, duración en Sprints 1 (15 días).
 
 Número | Nombre | Descripción | Criterios de Aceptación
 -- | -- | -- | --
-1 | Registrar Marca | Como encargado del taller mecánico, quiero registrar la marca de los vehículos que ingresan al taller para poder diferenciar los vehículos por esta categoría.  |  
-2 | Modificar Marca | Como encargado del taller mecánico, quiero poder modificar los datos de una marca de un vehículo para corregir errores o actualizar información.  |  
+1 | Registrar Marca | Como encargado del taller mecánico, quiero registrar la marca de los vehículos que ingresan al taller para poder diferenciar los vehículos por esta categoría. |  
+2 | Modificar Marca | Como encargado del taller mecánico, quiero poder modificar los datos de una marca de un vehículo para corregir errores o actualizar información. |  
 3 | Eliminar Marca | Como encargado del taller mecánico, quiero poder eliminar la marca de un vehículo que ya no atendemos o no existe para mantener el sistema en un funcionamiento optimo.  |  
-4 | Consultar Marca | Como encargado del taller mecánico, quiero poder consultar las marcas de los vehículos para conocer las marcas que atendemos.  |  
-5 | Registrar Modelo |   |  
-6 | Modificar Modelo |   |  
-7 | Eliminar Modelo |   |  
-8 | Consultar Modelo |   |  
-9 | Registrar Vehículo |   |  
-10 | Modificar Vehículo |   |  
-11 | Eliminar Vehículo |   |  
-12 | Consultar Vehículo |   |  
+4 | Consultar Marca | Como encargado del taller mecánico, quiero poder consultar las marcas de los vehículos para conocer las marcas que atendemos. |  
+5 | Registrar Modelo | Como encargado del taller, quiero poder registrar nuevos modelos de vehículos para mantener un registro de los modelos de vehículos que el taller atiende. |  
+6 | Modificar Modelo | Como encargado del taller, quiero poder modificar los detalles de los modelos de vehículos para mantener la información del modelo actualizada o si se cometió un error. |  
+7 | Eliminar Modelo | Como encargado del taller, quiero tener la opción de eliminar modelos de la base de datos para quitar un modelo que ya no está en producción o si nuestro taller ha decidido no proporcionar servicios para ese modelo. |  
+8 | Consultar Modelo | Como encargado del taller, quiero poder consultar y ver los detalles de los diferentes modelos para verificar la información del modelo al atender a los vehículos. |  
+9 | Registrar Vehículo | Como encargado del taller, quiero poder registrar vehículos en el sistema para mantener un registro de los vehículos que el taller atiende. |  
+10 | Modificar Vehículo | Como encargado del taller, quiero poder modificar los detalles de los vehículos para actualizar la información del vehículo cuando esta cambie con el tiempo. |  
+11 | Eliminar Vehículo | Como encargado del taller, quiero poder eliminar un vehículo para quitar un vehiculo que ya no esta en servicio o si nuestro taller ha decidido no proporcionar servicios para ese vehículo en particular. |  
+12 | Consultar Vehículo | Como encargado del taller, quiero poder consultar los detalles de un vehiculo para tener informacion detallada de los mismo que entran al taller. |  
 13 | Registrar Cliente | Cómo encargado del taller mecánico, quiero poder registrar un cliente, para poder relacionarlo con los vehículos que atiendo en el taller. | Se debe ingresar el DNI, número de teléfono, nombre y apellido de la persona, email y dirección son opcionales. El DNI y número de teléfono solo aceptan números.
 14 | Modificar Cliente | Como encargado del taller mecánico, quiero poder dar de baja los datos de un cliente para que ya no aparezca en los resultados de búsqueda y sea más fácil encontrar a otros clientes. | Se debe ingresar el DNI, número de teléfono, nombre y apellido de la persona, email y dirección son opcionales.El DNI y número de teléfono solo aceptan números.
 15 | Eliminar Cliente | Como encargado del taller mecánico, quiero poder dar de baja los datos de un cliente para que ya no aparezca en los resultados de búsqueda y sea más fácil encontrar a otros clientes. | Se debe poder seleccionar al cliente que desea eliminar de la lista de clientes. Se debe mostrar una confirmación para asegurarse de que desea eliminar al cliente. Al confirmar la eliminación, el cliente debe cambiar su estado en la base de datos para no ser mostrado en los resultados de búsqueda..
