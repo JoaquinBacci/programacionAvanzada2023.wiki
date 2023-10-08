@@ -19,7 +19,7 @@ Developer 1 | Joaquín Baccifava
 Developer 2 | Mauricio F. Flores
 Developer 3 | Mateo Ferradans
 Developer 4 | Maite Mancini Buteler
-Developer 5 | Nicolas Mamani
+Developer 5 | Nicolás Mamani
 
 </div><!--EndFragment-->
 </body>
@@ -27,6 +27,7 @@ Developer 5 | Nicolas Mamani
 
 # Versión 0.1
 Entrega Aproximada 11/09/2023, duración en Sprints 1 (15 días).
+
 * Interfaces de Usuario
 
 <a href="https://imgbox.com/gSUApbrw" target="_blank"><img src="https://images2.imgbox.com/ec/b0/gSUApbrw_o.png" alt="image host"/></a>
@@ -52,8 +53,8 @@ Número | Nombre | Descripción | Criterios de Aceptación
 8 | Consultar Modelo | Como encargado del taller, quiero poder consultar y ver los detalles de los diferentes modelos para verificar la información del modelo al atender a los vehículos. |  
 9 | Registrar Vehículo | Como encargado del taller, quiero poder registrar vehículos en el sistema para mantener un registro de los vehículos que el taller atiende. |  
 10 | Modificar Vehículo | Como encargado del taller, quiero poder modificar los detalles de los vehículos para actualizar la información del vehículo cuando esta cambie con el tiempo. |  
-11 | Eliminar Vehículo | Como encargado del taller, quiero poder eliminar un vehículo para quitar un vehiculo que ya no esta en servicio o si nuestro taller ha decidido no proporcionar servicios para ese vehículo en particular. |  
-12 | Consultar Vehículo | Como encargado del taller, quiero poder consultar los detalles de un vehiculo para tener informacion detallada de los mismo que entran al taller. |  
+11 | Eliminar Vehículo | Como encargado del taller, quiero poder eliminar un vehículo para quitar un vehículo que ya no esta en servicio o si nuestro taller ha decidido no proporcionar servicios para ese vehículo en particular. |  
+12 | Consultar Vehículo | Como encargado del taller, quiero poder consultar los detalles de un vehículo para tener información detallada de los mismo que entran al taller. |  
 13 | Registrar Cliente | Cómo encargado del taller mecánico, quiero poder registrar un cliente, para poder relacionarlo con los vehículos que atiendo en el taller. | Se debe ingresar el DNI, número de teléfono, nombre y apellido de la persona, email y dirección son opcionales. El DNI y número de teléfono solo aceptan números.
 14 | Modificar Cliente | Como encargado del taller mecánico, quiero poder dar de baja los datos de un cliente para que ya no aparezca en los resultados de búsqueda y sea más fácil encontrar a otros clientes. | Se debe ingresar el DNI, número de teléfono, nombre y apellido de la persona, email y dirección son opcionales.El DNI y número de teléfono solo aceptan números.
 15 | Eliminar Cliente | Como encargado del taller mecánico, quiero poder dar de baja los datos de un cliente para que ya no aparezca en los resultados de búsqueda y sea más fácil encontrar a otros clientes. | Se debe poder seleccionar al cliente que desea eliminar de la lista de clientes. Se debe mostrar una confirmación para asegurarse de que desea eliminar al cliente. Al confirmar la eliminación, el cliente debe cambiar su estado en la base de datos para no ser mostrado en los resultados de búsqueda..
@@ -74,6 +75,12 @@ Número | Nombre | Descripción | Criterios de Aceptación
 # Versión 0.2
 Entrega Aproximada 09/10/2023, duración en Sprints 2 (30 días).
 
-* Interfaces de Usuario
+* Maquetas de Interfaces de Usuario
+
+<a href="https://imgbox.com/lDYqlhUW" target="_blank"><img src="https://images2.imgbox.com/2d/6d/lDYqlhUW_o.png" alt="image host"/></a>
+<a href="https://imgbox.com/pPTlEqkB" target="_blank"><img src="https://images2.imgbox.com/01/f8/pPTlEqkB_o.png" alt="image host"/></a>
+<a href="https://imgbox.com/OOEOGnsw" target="_blank"><img src="https://images2.imgbox.com/49/65/OOEOGnsw_o.png" alt="image host"/></a>
+
 * User Stories
+
 * Diagrama Entidad Relación
