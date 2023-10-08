@@ -58,10 +58,10 @@ Número | Nombre | Descripción | Criterios de Aceptación
 14 | Modificar Cliente | Como encargado del taller mecánico, quiero poder dar de baja los datos de un cliente para que ya no aparezca en los resultados de búsqueda y sea más fácil encontrar a otros clientes. | Se debe ingresar el DNI, número de teléfono, nombre y apellido de la persona, email y dirección son opcionales.El DNI y número de teléfono solo aceptan números.
 15 | Eliminar Cliente | Como encargado del taller mecánico, quiero poder dar de baja los datos de un cliente para que ya no aparezca en los resultados de búsqueda y sea más fácil encontrar a otros clientes. | Se debe poder seleccionar al cliente que desea eliminar de la lista de clientes. Se debe mostrar una confirmación para asegurarse de que desea eliminar al cliente. Al confirmar la eliminación, el cliente debe cambiar su estado en la base de datos para no ser mostrado en los resultados de búsqueda..
 16 | Consultar Cliente | Como encargado del taller mecánico, buscar un cliente y poder ver sus datos personales cuando sea necesario. | Se debe poder buscar al cliente por su nombre o DNI. Al seleccionar al cliente de la lista, se deben mostrar todos sus datos personales.
-17 | Registrar Tecnico |   |  
-18 | Modificar Tecnico |   |  
-19 | Eliminar Tecnico |   |  
-20 | Consultar Tecnico |   |  
+17 | Registrar Técnico | Como encargado del taller, quiero poder registrar un nuevo técnico para saber cual es mi disponibilidad de especialistas para realizar los servicios a los vehículos. | Se debe ingresar el DNI, número de teléfono, nombre, apellido y legajo del técnico, email y dirección son opcionales. El DNI y número de teléfono solo aceptan números.
+18 | Modificar Técnico | Como encargado del taller, quiero poder modificar los detalles de un técnico para poder mantener su información y disponibilidad actualizada. |  IDEM ANTERIOR
+19 | Eliminar Técnico | Como encargado del taller, quiero poder eliminar a un técnico del sistema cuando ya no esté trabajando en el taller para mantener el sistema limpio y libre de entradas innecesarias. | Se debe poder seleccionar al técnico que desea eliminar de la lista de técnico. Se debe mostrar una confirmación para asegurarse de que desea eliminar al cliente. Al confirmar la eliminación, el cliente debe cambiar su estado en la base de datos para no ser mostrado en los resultados de búsqueda. 
+20 | Consultar Técnico | Como encargado del taller, quiero poder consultar los detalles de un técnico para tener información rápida y precisa sobre los técnicos, poder  asignar trabajos y revisar la disponibilidad. | Se debe poder buscar al técnico por su nombre, DNI o legajo. Al seleccionar al cliente de la lista, se deben mostrar todos sus datos personales. 
 
 </div><!--EndFragment-->
 </body>
