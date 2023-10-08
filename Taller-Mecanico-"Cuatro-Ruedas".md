@@ -28,6 +28,13 @@ Developer 5 | Nicolas Mamani
 # Versión 0.1
 Entrega Aproximada 11/09/2023, duración en Sprints 1 (15 días).
 * Interfaces de Usuario
+
+<a href="https://imgbox.com/gSUApbrw" target="_blank"><img src="https://images2.imgbox.com/ec/b0/gSUApbrw_o.png" alt="image host"/></a>
+<a href="https://imgbox.com/BCmM53IV" target="_blank"><img src="https://images2.imgbox.com/73/6e/BCmM53IV_o.png" alt="image host"/></a>
+<a href="https://imgbox.com/W8FdiJnn" target="_blank"><img src="https://images2.imgbox.com/5f/56/W8FdiJnn_o.png" alt="image host"/></a>
+<a href="https://imgbox.com/D5B1HO6p" target="_blank"><img src="https://images2.imgbox.com/a3/57/D5B1HO6p_o.png" alt="image host"/></a>
+<a href="https://imgbox.com/Qs02UX4f" target="_blank"><img src="https://images2.imgbox.com/79/0b/Qs02UX4f_o.png" alt="image host"/></a>
+
 * User Stories
 
 <html><body>
@@ -35,10 +42,10 @@ Entrega Aproximada 11/09/2023, duración en Sprints 1 (15 días).
 
 Número | Nombre | Descripción | Criterios de Aceptación
 -- | -- | -- | --
-1 | Registrar Marca |   |  
-2 | Modificar Marca |   |  
-3 | Eliminar Marca |   |  
-4 | Consultar Marca |   |  
+1 | Registrar Marca | Como encargado del taller mecánico, quiero registrar la marca de los vehículos que ingresan al taller para poder diferenciar los vehículos por esta categoría.  |  
+2 | Modificar Marca | Como encargado del taller mecánico, quiero poder modificar los datos de una marca de un vehículo para corregir errores o actualizar información.  |  
+3 | Eliminar Marca | Como encargado del taller mecánico, quiero poder eliminar la marca de un vehículo que ya no atendemos o no existe para mantener el sistema en un funcionamiento optimo.  |  
+4 | Consultar Marca | Como encargado del taller mecánico, quiero poder consultar las marcas de los vehículos para conocer las marcas que atendemos.  |  
 5 | Registrar Modelo |   |  
 6 | Modificar Modelo |   |  
 7 | Eliminar Modelo |   |  
