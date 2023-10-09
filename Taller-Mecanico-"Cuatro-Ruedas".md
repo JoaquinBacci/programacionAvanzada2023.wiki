@@ -27,7 +27,7 @@ Developer 5 | Nicolás Mamani
 # Versión 0.1
 Entrega Aproximada 11/09/2023, duración en Sprints 1 (15 días).
 
-* Interfaces de Usuario
+## Interfaces de Usuario
 
 <a href="https://imgbox.com/gSUApbrw" target="_blank"><img src="https://images2.imgbox.com/ec/b0/gSUApbrw_o.png" alt="image host"/></a>
 <a href="https://imgbox.com/BCmM53IV" target="_blank"><img src="https://images2.imgbox.com/73/6e/BCmM53IV_o.png" alt="image host"/></a>
@@ -35,7 +35,7 @@ Entrega Aproximada 11/09/2023, duración en Sprints 1 (15 días).
 <a href="https://imgbox.com/D5B1HO6p" target="_blank"><img src="https://images2.imgbox.com/a3/57/D5B1HO6p_o.png" alt="image host"/></a>
 <a href="https://imgbox.com/Qs02UX4f" target="_blank"><img src="https://images2.imgbox.com/79/0b/Qs02UX4f_o.png" alt="image host"/></a>
 
-* User Stories
+## User Stories
 
 <html><body>
 <!--StartFragment--><div dir="ltr" style="margin-left:0pt;" align="left" id="docs-internal-guid-c5106114-7fff-d653-7b3a-445199f37345">
@@ -67,14 +67,14 @@ Número | Nombre | Descripción | Criterios de Aceptación
 </body>
 </html>
 
-* Diagrama Entidad Relación
+## Diagrama Entidad Relación
 
 <a href="https://imgbox.com/A8XVBGZx" target="_blank"><img src="https://images2.imgbox.com/3a/95/A8XVBGZx_o.png" alt="image host"/></a>
 
 # Versión 0.2
 Entrega Aproximada 09/10/2023, duración en Sprints 2 (30 días).
 
-* Maquetas de Interfaces de Usuario
+## Maquetas de Interfaces de Usuario
 
 <a href="https://imgbox.com/lDYqlhUW" target="_blank"><img src="https://images2.imgbox.com/2d/6d/lDYqlhUW_o.png" alt="image host"/></a>
 <a href="https://imgbox.com/pPTlEqkB" target="_blank"><img src="https://images2.imgbox.com/01/f8/pPTlEqkB_o.png" alt="image host"/></a>
