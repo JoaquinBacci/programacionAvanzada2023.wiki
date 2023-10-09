@@ -80,7 +80,7 @@ Entrega Aproximada 09/10/2023, duración en Sprints 2 (30 días).
 <a href="https://imgbox.com/pPTlEqkB" target="_blank"><img src="https://images2.imgbox.com/01/f8/pPTlEqkB_o.png" alt="image host"/></a>
 <a href="https://imgbox.com/OOEOGnsw" target="_blank"><img src="https://images2.imgbox.com/49/65/OOEOGnsw_o.png" alt="image host"/></a>
 
-* User Stories
+## Product Backlog
 
 Número | Nombre | Descripción | Criterios de Aceptación
 -- | -- | -- | --
@@ -96,14 +96,14 @@ Número | Nombre | Descripción | Criterios de Aceptación
 27 | Eliminar Orden de Trabajo | CREO QUE NO SE PERMITÍA, SI ES ASÍ BORRAR |  
 28 | Consultar Orden de Trabajo | Como Técnico, quiero poder consultar las órdenes de trabajo para ver los detalles de los servicios realizados. |
 
-# Diagrama Entidad Relación
+## Diagrama Entidad Relación
 ![image](https://github.com/JoaquinBacci/programacionAvanzada2023/assets/105308138/67be6876-7dae-476a-bcaa-be83c513b7fe)
 
 
-# Deuda Técnica
+## Deuda Técnica
 No se considera la siguiente historia de usuario "Como usuario, quiero tener la opción de adjuntar imágenes o archivos relacionados con la orden de trabajo para un mejor seguimiento y referencia visual El sistema debe permitir la creación de órdenes de trabajo, solicitando la información del vehículo, como la marca, modelo, año y patente."
 
-# Forma de trabajar
+## Forma de trabajar
 Para la organización de este segundo trabajo practico hicimos uso de la tabla TO-DO que se encuentra en Projects de Github, donde de esta manera dividimos la tabla en 4 columnas:
 * New: son todas las actividades que no se han inicializado.
 * InProgress: son todas las actividades donde algun miembro del equipo esta trabajando.
