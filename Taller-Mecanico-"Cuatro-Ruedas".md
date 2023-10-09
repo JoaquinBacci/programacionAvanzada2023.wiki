@@ -97,7 +97,7 @@ Número | Nombre | Descripción | Criterios de Aceptación
 # Deuda Técnica
 No se considera la siguiente historia de usuario "Como usuario, quiero tener la opción de adjuntar imágenes o archivos relacionados con la orden de trabajo para un mejor seguimiento y referencia visual El sistema debe permitir la creación de órdenes de trabajo, solicitando la información del vehículo, como la marca, modelo, año y patente."
 
-#Forma de trabajar
+# Forma de trabajar
 Para la organización de este segundo trabajo practico hicimos uso de la tabla TO-DO que se encuentra en Projects de Github, donde de esta manera dividimos la tabla en 4 columnas:
 * New: son todas las actividades que no se han inicializado.
 * InProgress: son todas las actividades donde algun miembro del equipo esta trabajando.
