@@ -87,10 +87,14 @@ Número | Nombre | Descripción | Criterios de Aceptación
 13 | Registrar Cliente | Cómo encargado del taller mecánico, quiero poder registrar un cliente, para poder relacionarlo con los vehículos que atiendo en el taller. | Se debe ingresar el DNI, número de teléfono, nombre y apellido de la persona, email, dirección y _**licencia de conducir**_ son opcionales. El DNI y número de teléfono solo aceptan números.
 14 | Modificar Cliente | Como encargado del taller mecánico, quiero poder dar de baja los datos de un cliente para que ya no aparezca en los resultados de búsqueda y sea más fácil encontrar a otros clientes. | Se debe ingresar el DNI, número de teléfono, nombre y apellido de la persona, email, dirección y _**licencia de conducir**_ son opcionales.El DNI y número de teléfono solo aceptan números.
 16 | Consultar Cliente | Como encargado del taller mecánico, quiero buscar un cliente y poder ver sus datos personales cuando sea necesario. | Se debe poder buscar al cliente por su nombre, DNI o _**por fecha de ultima visita**_. Al seleccionar al cliente de la lista, se deben mostrar todos sus datos personales.
-21 | Registrar Orden de Trabajo | Como Técnico, quiero poder registrar nuevas órdenes de trabajo para mantener un registro de todas las tareas que realice. |  
-22 | Modificar Orden de Trabajo | Como Técnico, quiero poder modificar las órdenes de trabajo existentes para mantener actualizada la información en caso de que haya habido un error o no se hayan cargado todos los servicios realizados. |  
-23 | Eliminar Orden de Trabajo | CREO QUE NO SE PERMITÍA, SI ES ASÍ BORRAR |  
-24 | Consultar Orden de Trabajo | Como Técnico, quiero poder consultar las órdenes de trabajo para ver los detalles de los servicios realizados. |
+21 | Registrar Servicio | Como encargado del taller, quiero poder registrar nuevos servicios que ofrece mi taller, para poder ofrecerlos a mis clientes. | Se debe ingresar el nombre, la descripción y el precio del servicio.
+22 | Modificar Servicio | Como encargado del taller, quiero poder modificar la información de un servicio que ofrece mi taller, para poder mantenerlo actualizado los servicios que ofrezco | Se debe ingresar el nombre, la descripción y el precio del servicio.
+23 | Eliminar Servicio | Como encargado del taller, quiero poder eliminar un servicio que mi taller ya no ofrece |  
+24 | Consultar Servicio | Como encargado del taller, quiero poder consultar la información de un servicio que ofrece mi taller, para poder proporcionar información precisa a mis clientes. |  
+25 | Registrar Orden de Trabajo | Como Técnico, quiero poder registrar nuevas órdenes de trabajo para mantener un registro de todas las tareas que realice. |  
+26 | Modificar Orden de Trabajo | Como Técnico, quiero poder modificar las órdenes de trabajo existentes para mantener actualizada la información en caso de que haya habido un error o no se hayan cargado todos los servicios realizados. |  
+27 | Eliminar Orden de Trabajo | CREO QUE NO SE PERMITÍA, SI ES ASÍ BORRAR |  
+28 | Consultar Orden de Trabajo | Como Técnico, quiero poder consultar las órdenes de trabajo para ver los detalles de los servicios realizados. |
 
 * Diagrama Entidad Relación
 
