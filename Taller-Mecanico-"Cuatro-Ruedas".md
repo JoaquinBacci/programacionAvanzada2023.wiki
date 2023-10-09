@@ -83,4 +83,15 @@ Entrega Aproximada 09/10/2023, duración en Sprints 2 (30 días).
 
 * User Stories
 
+Número | Nombre | Descripción | Criterios de Aceptación
+-- | -- | -- | --
+13 | Registrar Cliente | Cómo encargado del taller mecánico, quiero poder registrar un cliente, para poder relacionarlo con los vehículos que atiendo en el taller. | Se debe ingresar el DNI, número de teléfono, nombre y apellido de la persona, email y dirección son opcionales. El DNI y número de teléfono solo aceptan números.
+14 | Modificar Cliente | Como encargado del taller mecánico, quiero poder dar de baja los datos de un cliente para que ya no aparezca en los resultados de búsqueda y sea más fácil encontrar a otros clientes. | Se debe ingresar el DNI, número de teléfono, nombre y apellido de la persona, email y dirección son opcionales.El DNI y número de teléfono solo aceptan números.
+15 | Eliminar Cliente | Como encargado del taller mecánico, quiero poder dar de baja los datos de un cliente para que ya no aparezca en los resultados de búsqueda y sea más fácil encontrar a otros clientes. | Se debe poder seleccionar al cliente que desea eliminar de la lista de clientes. Se debe mostrar una confirmación para asegurarse de que desea eliminar al cliente. Al confirmar la eliminación, el cliente debe cambiar su estado en la base de datos para no ser mostrado en los resultados de búsqueda..
+16 | Consultar Cliente | Como encargado del taller mecánico, buscar un cliente y poder ver sus datos personales cuando sea necesario. | Se debe poder buscar al cliente por su nombre o DNI. Al seleccionar al cliente de la lista, se deben mostrar todos sus datos personales.
+21 | Registrar Orden de Trabajo |  |  
+22 | Modificar Orden de Trabajo |  |  
+23 | Eliminar Orden de Trabajo | CREO QUE NO SE PERMITÍA, SI ES ASÍ BORRAR |  
+24 | Consultar Orden de Trabajo |  |
+
 * Diagrama Entidad Relación
