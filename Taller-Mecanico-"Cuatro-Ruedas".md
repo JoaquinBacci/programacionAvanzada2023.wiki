@@ -90,10 +90,9 @@ Número | Nombre | Descripción | Criterios de Aceptación
 21 | Registrar Servicio | Como encargado del taller, quiero poder registrar nuevos servicios que ofrece mi taller, para poder ofrecerlos a mis clientes. | Se debe ingresar el nombre, la descripción y el precio del servicio.
 22 | Modificar Servicio | Como encargado del taller, quiero poder modificar la información de un servicio que ofrece mi taller, para poder mantenerlo actualizado los servicios que ofrezco | Se debe ingresar el nombre, la descripción y el precio del servicio.
 23 | Eliminar Servicio | Como encargado del taller, quiero poder eliminar un servicio que mi taller ya no ofrece |  Se debe poder seleccionar el servicio que desea eliminar. Se debe mostrar una confirmación para asegurarse de que desea eliminar al cliente. Al confirmar la eliminación, el servicio debe cambiar su estado en la base de datos para no ser mostrado en los resultados de búsqueda.
-24 | Consultar Servicio | Como encargado del taller, quiero poder consultar la información de un servicio que ofrece mi taller, para poder proporcionar información precisa a mis clientes. |  
-25 | Registrar Orden de Trabajo | Como Técnico, quiero poder registrar nuevas órdenes de trabajo para mantener un registro de todas las tareas que realice. |  
-26 | Modificar Orden de Trabajo | Como Técnico, quiero poder modificar las órdenes de trabajo existentes para mantener actualizada la información en caso de que haya habido un error o no se hayan cargado todos los servicios realizados. |  
-27 | Eliminar Orden de Trabajo | CREO QUE NO SE PERMITÍA, SI ES ASÍ BORRAR |  
+24 | Consultar Servicio | Como encargado del taller, quiero poder consultar la información de un servicio que ofrece mi taller, para poder proporcionar información precisa a mis clientes. | Se debe poder buscar el servicio por descripción o nombre. Al seleccionar el servicio de la lista, se deben mostrar todos sus datos.
+25 | Registrar Orden de Trabajo | Como Técnico, quiero poder registrar nuevas órdenes de trabajo para mantener un registro de todas las tareas que realice. | Se debe seleccionar el cliente, vehículo, técnico y al menos un servicio a realizar, el sistema debe calcular la suma de todos los servicios realizados.
+26 | Modificar Orden de Trabajo | Como Técnico, quiero poder modificar las órdenes de trabajo existentes para mantener actualizada la información en caso de que haya habido un error o no se hayan cargado todos los servicios realizados. | 
 28 | Consultar Orden de Trabajo | Como Técnico, quiero poder consultar las órdenes de trabajo para ver los detalles de los servicios realizados. |
 
 ## Diagrama Entidad Relación
