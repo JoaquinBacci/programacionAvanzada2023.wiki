@@ -93,3 +93,6 @@ Número | Nombre | Descripción | Criterios de Aceptación
 24 | Consultar Orden de Trabajo | Como Técnico, quiero poder consultar las órdenes de trabajo para ver los detalles de los servicios realizados. |
 
 * Diagrama Entidad Relación
+
+* Deuda Técnica
+No se considera la siguiente historia de usuario "Como usuario, quiero tener la opción de adjuntar imágenes o archivos relacionados con la orden de trabajo para un mejor seguimiento y referencia visual El sistema debe permitir la creación de órdenes de trabajo, solicitando la información del vehículo, como la marca, modelo, año y patente."
