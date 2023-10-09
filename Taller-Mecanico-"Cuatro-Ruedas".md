@@ -14,7 +14,6 @@ diarias, desde la recepción de vehículos hasta la entrega de los mismos a los 
 Responsabilidad | Persona Responsable
 -- | --
 Product Owner | Juan Vanzetti
-Scrum Master | Juan Tarletta
 Developer 1 | Joaquín Baccifava
 Developer 2 | Mauricio F. Flores
 Developer 3 | Mateo Ferradans
